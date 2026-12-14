@@ -1,0 +1,8 @@
+beautifulsoup4
+fastapi
+httpx
+matplotlib
+pandas
+pydantic
+requests
+uvicorn
